@@ -117,26 +117,26 @@ Write the partition table:
 
 Verify the partitions:
 
-   sudo fdisk /dev/sdx
-   
-   Welcome to fdisk (util-linux 2.27.1).
-   Changes will remain in memory only, until you decide to write them.
-   Be careful before using the write command.
-   
-   
-   Command (m for help): p
-   Disk /dev/sdd: 7.4 GiB, 7948206080 bytes, 15523840 sectors
-   Units: sectors of 1 * 512 = 512 bytes
-   Sector size (logical/physical): 512 bytes / 512 bytes
-   I/O size (minimum/optimal): 512 bytes / 512 bytes
-   Disklabel type: dos
-   Disk identifier: 0x1c313c97
-   
-   Device     Boot  Start      End  Sectors  Size Id Type
-   /dev/sdd1         2048   309247   307200  150M  b W95 FAT32
-   /dev/sdd2       309248 15523839 15214592  7.3G 83 Linux
-
-   Command (m for help): q   
+    sudo fdisk /dev/sdx
+    
+    Welcome to fdisk (util-linux 2.27.1).
+    Changes will remain in memory only, until you decide to write them.
+    Be careful before using the write command.
+    
+    
+    Command (m for help): p
+    Disk /dev/sdd: 7.4 GiB, 7948206080 bytes, 15523840 sectors
+    Units: sectors of 1 * 512 = 512 bytes
+    Sector size (logical/physical): 512 bytes / 512 bytes
+    I/O size (minimum/optimal): 512 bytes / 512 bytes
+    Disklabel type: dos
+    Disk identifier: 0x1c313c97
+    
+    Device     Boot  Start      End  Sectors  Size Id Type
+    /dev/sdd1         2048   309247   307200  150M  b W95 FAT32
+    /dev/sdd2       309248 15523839 15214592  7.3G 83 Linux
+    
+    Command (m for help): q   
 
 # Creating filesystems
 
