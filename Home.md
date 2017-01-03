@@ -1,5 +1,8 @@
 # Welcome to the buildroot-wpe wiki!
 
+## Building and deploying on Raspberry Pi (2/3)
+
+
 ## FAQ
 
 1. After boot the system has no accurate clock (time) value. 
