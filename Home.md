@@ -14,11 +14,3 @@
 
             date
 
-2. [Building-and-deploying-on-Raspberry-Pi-(2-3)](Building-and-deploying-on-Raspberry-Pi-(2-3))
-
-   Section explains how to build software and how to deploy it to a Raspberry Pi 2 or 3.
-
-3. [Execution architecture](Execution architecture)
-
-   Section explains which processes are running and how they interact at an overall level.
-
