@@ -2,6 +2,7 @@
 
 ## Building and deploying on Raspberry Pi (2/3)
 
+[See here](Building-and-deploying-on-Raspberry-Pi-(2-3))
 
 ## FAQ
 
