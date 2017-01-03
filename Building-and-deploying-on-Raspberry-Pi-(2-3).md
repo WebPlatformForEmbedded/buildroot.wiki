@@ -49,8 +49,8 @@ After the build finished successfully, the following files are present in output
 Insert the SD card. Find out which device the SD card is attached to (let's call this /dev/sdx). Create partitions on the SD card:
 
     rene@ubuntu:~/workspace/buildroot-wpe$ sudo fdisk /dev/sdx
-
-Welcome to fdisk (util-linux 2.27.1).
+    
+    Welcome to fdisk (util-linux 2.27.1).
 Changes will remain in memory only, until you decide to write them.
 Be careful before using the write command.
 
