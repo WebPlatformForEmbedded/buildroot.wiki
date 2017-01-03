@@ -1,9 +1,5 @@
 # Welcome to the buildroot-wpe wiki!
 
-## Building and deploying on Raspberry Pi (2/3)
-
-[See here](Building-and-deploying-on-Raspberry-Pi-(2-3))
-
 ## FAQ
 
 1. After boot the system has no accurate clock (time) value. 
@@ -19,3 +15,5 @@
             date
 
 2. [Building-and-deploying-on-Raspberry-Pi-(2-3)](Building-and-deploying-on-Raspberry-Pi-(2-3))
+
+   Section explains how to build software and how to deploy it to a Raspberry Pi 2 or 3.
